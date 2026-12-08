@@ -1031,8 +1031,34 @@ function CostsTab({ slug, keyBase, fallback }) {
   const c = useContent()
   const deliverables = fallback.costs?.deliverables
   const barContainer = fallback.costs?.barAndContainer
+  const priceNote = fallback.costs?.priceNote
   return (
     <div>
+      {priceNote && (
+        <section
+          style={{
+            marginBottom: 36,
+            padding: '22px 26px',
+            borderRadius: 14,
+            background: 'rgba(200, 241, 58, 0.08)',
+            border: '1px solid rgba(200, 241, 58, 0.45)',
+          }}
+        >
+          <h3
+            className="display"
+            style={{ fontSize: 'clamp(20px, 2.6vw, 26px)', color: 'var(--lime)', lineHeight: 1.1, marginBottom: 10 }}
+          >
+            <Editable k={`${keyBase}.costs.priceNote.headline`}>
+              {c(`${keyBase}.costs.priceNote.headline`, priceNote.headline)}
+            </Editable>
+          </h3>
+          <p style={{ color: 'var(--cream)', fontSize: 15, lineHeight: 1.55 }}>
+            <Editable k={`${keyBase}.costs.priceNote.body`} multiline>
+              {c(`${keyBase}.costs.priceNote.body`, priceNote.body)}
+            </Editable>
+          </p>
+        </section>
+      )}
       {deliverables && (
         <section style={{ marginBottom: 48 }}>
           <div className="eyebrow" style={{ marginBottom: 10 }}>
