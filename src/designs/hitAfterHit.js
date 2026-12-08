@@ -1,0 +1,205 @@
+// "Hit After Hit" — a 9-hole crazy golf course themed around a
+// musician's journey through the late 1980s. Nine holes walk the
+// player from the first spark of inspiration all the way through to
+// headlining a festival. Art direction is classic late-80s LP sleeve:
+// cosmic airbrush skies, flaming chrome type, vinyl, UFOs, pyrotechnics.
+//
+// Imagery lives under /public/present/hit-after-hit/. The holes list
+// below is in NARRATIVE order (the order a player plays them), not
+// catalogue order. Course not built yet, so there's no "photos" tab.
+const art = (f) => `/present/hit-after-hit/${f}`
+
+export const hitAfterHitDesign = {
+  id: 'hit-after-hit',
+  title: 'Hit After Hit',
+  shortTitle: 'Hit After Hit',
+  chooserBlurb:
+    'A bespoke 9-hole course that follows a musician from the first spark of inspiration through writing, recording, pressing, touring and finally headlining the festival. Set in the late 1980s, cosmic airbrush art direction, vinyl and chrome.',
+  chooserImage: art('poster.webp'),
+
+  heroImage: art('poster.webp'),
+  heroVideo: '',
+
+  intro: {
+    eyebrow: 'Private presentation',
+    headline: 'Hit After Hit · from bedroom to main stage',
+    body: `It's the 1980s. Music is recorded on tape, released on vinyl and played loud. Every great artist starts somewhere, and this is where your story begins.
+
+Hit After Hit is a nine-hole mini golf experience that follows the journey of an aspiring musician, from their first moment of inspiration to the bright lights of the main stage.
+
+The journey begins with a Walkman, discovering a song that inspires you to create something of your own. Back in your bedroom, melodies become handwritten notes, lyrics take shape and a synthesiser brings your ideas to life.
+
+Next, it's into the recording studio, navigating the mixing desk to perfect your sound. Your debut album is pressed onto vinyl and lands in the local record shop. Before long, your music is blasting out of boomboxes on street corners, and people are singing along.
+
+With a growing fanbase, it's time to hit the road. Life on the tour bus takes you from city to city until your name finally appears at the top of the festival poster.
+
+The ninth and final hole puts you centre stage, beneath the spotlights, in front of an adoring crowd.
+
+Nine holes. Nine chapters. One journey to rock stardom.`,
+  },
+
+  // No built photos yet — the design hides the "The Course" tab when
+  // this is false. Once we have real on-site shots, flip to an object
+  // with intro + holes[] in the same shape as londonCourse.js.
+  photos: false,
+
+  holes: {
+    intro:
+      'Below are the nine holes in narrative order, chapter by chapter. Each render shows the obstacle built and painted in its late-80s art direction. The same modular catalogue bases as the London course underneath; the Hit After Hit world sits on top as sculpts, paint and signage.',
+    items: [
+      {
+        n: 1,
+        catalogueTitle: 'Mini Loop + Mini Hill',
+        name: 'The Walkman',
+        image: art('h1-walkman.png'),
+        copy: 'Our musician puts on a Walkman and discovers a song that will change everything. Players putt along a cassette-yellow fairway, loop around a giant pair of headphones and roll into the first hole.',
+      },
+      {
+        n: 2,
+        catalogueTitle: 'Balancing Beam',
+        name: 'Handwritten Notes',
+        image: art('h2-lyrics.png'),
+        copy: 'Back in the bedroom. Melodies become handwritten notes, lyrics take shape. A delicate balance-beam fairway dressed as a sheet of staff paper, with note sculpts as bumpers and a pot of black ink on the side.',
+      },
+      {
+        n: 3,
+        catalogueTitle: 'Big Loop + Ramp',
+        name: 'The Synthesiser',
+        image: art('h3-synth.png'),
+        copy: 'The synthesiser brings the song to life. A big-loop obstacle re-skinned as an analogue Moog with patch cables, oscillators and envelopes — the ball runs down a piano-key ramp into the fairway.',
+      },
+      {
+        n: 4,
+        catalogueTitle: 'Shooter Deck',
+        name: 'The Recording Studio',
+        image: art('h4-mixing-desk.png'),
+        copy: 'Into the studio. A shooter-deck hole themed as a vintage mixing console — faders, VU meters, patch bays. Players have to navigate the ball through the maze of the desk to perfect the mix and reach the hole.',
+      },
+      {
+        n: 5,
+        catalogueTitle: '½ Pipe',
+        name: 'Pressed on Vinyl',
+        image: art('h5-boombox.png'),
+        copy: 'The debut record is cut. A ½-pipe fairway cradled between a giant cassette tape on one side and a chrome 80s boombox on the other — the music takes physical form and starts to travel.',
+      },
+      {
+        n: 6,
+        catalogueTitle: 'Jump & Catcher',
+        name: 'The Local Record Shop',
+        image: art('h6-record-shop.png'),
+        copy: 'The vinyl lands in the local record shop. A jump-and-catcher hole — players launch the ball up a ramp into a NEW RELEASES bin to score a bonus; miss and it drops into the bargain bin for another go.',
+      },
+      {
+        n: 7,
+        catalogueTitle: 'Big Ramp + Ball Runs',
+        name: 'The Tour Bus',
+        image: art('h7-tour-bus.png'),
+        copy: 'Fanbase growing — time to hit the road. A big-ramp fairway dressed as a motorway, with an ON TOUR sign — London · Manchester · Glasgow — and a tour bus rolling toward the next city.',
+      },
+      {
+        n: 8,
+        catalogueTitle: 'Big Ramps',
+        name: 'Top of the Festival Poster',
+        image: art('h8-festival-poster.png'),
+        copy: 'Your name finally appears at the top of the bill. A big-ramp hole with a towering festival poster as the backdrop — HEADLINER in distressed red type, line-up stacked below, tickets on sale now.',
+      },
+      {
+        n: 9,
+        catalogueTitle: 'Skeeball',
+        name: 'Centre Stage',
+        image: art('h9-main-stage.png'),
+        copy: 'The final hole. Centre stage beneath the spotlights, crowd silhouettes rising into the sun behind a scaffold stage with speaker stacks, pyro and a lightning-bolt banner. Skeeball target slots score the night and catch the balls.',
+      },
+    ],
+  },
+
+  scale: {
+    eyebrow: 'The build',
+    headline: 'Same modular build · 1980s cosmic art direction on top',
+    body: `Each hole averages 6m², a 9-hole course fits comfortably into 80–150m² depending on circulation and theming.
+
+Shares the same modular obstacle library as the London course, so the engineering, pallets, install crew and timeline carry over. The 80s art direction — airbrush skies, flaming chrome type, vinyl UFOs, lasers, pyrotechnics — is applied on top during the paint and sculpt phase.`,
+    planImage: '/present/live-nation/layout-plan-top.webp',
+    planIsoImage: '/present/live-nation/layout-plan-iso.webp',
+    dimensions: '10m × 20m pitch',
+    storage: {
+      eyebrow: 'Storage & bar',
+      headline: 'Same 40ft container footprint',
+      body: `Hit After Hit ships and stores in the same single 40ft container as the London course, with the rear end fitted out as a built-in bar. One pop-up footprint, re-skinned.
+
+Delivery, stacking order and bar fit-out are handled by Wacky Works. When the course isn't in use, the container doubles as its own storage.`,
+      image: '/present/live-nation/storage-container.webp',
+      caption: 'Interior of a 40ft container · course stacked front (white) · bar fitted at rear (blue)',
+    },
+  },
+
+  costs: {
+    eyebrow: 'Investment · concept quote',
+    headline: 'Pricing for a new-build Hit After Hit course',
+    body: `All prices exclude VAT. Indicative concept pricing — firmed up once the hole designs are signed off.`,
+    deliverables: {
+      eyebrow: 'What you get',
+      headline: 'Deliverables',
+      items: [
+        '9 bespoke Hit After Hit holes, sculpted and hand-painted in late-80s LP sleeve style',
+        'Painted drinks barrels for each hole, themed to that chapter',
+        'Club rack',
+        'House rules sign',
+        'Scorecard design (Hit After Hit art direction)',
+        'Balls',
+        'Pencils',
+      ],
+    },
+    barAndContainer: {
+      eyebrow: 'Optional add-on',
+      headline: 'Bar & Container',
+      price: '£25k',
+      priceNote: '+ VAT',
+      intro: 'Theme-painted 40ft container (both sides, Hit After Hit art direction) with a full interior bar fit-out, delivered ready to serve.',
+      items: [
+        '2 × cocktail stations',
+        '2 × fridges',
+        'Liquor bottles, counters + shelves',
+        'Water in & out',
+        'Power in on fuseboard',
+        'Bar sign (Hit After Hit theme)',
+        'Container exterior theme-painted both sides',
+      ],
+    },
+    packages: [
+      {
+        name: 'Concept + Design Development',
+        total: '£TBC',
+        blurb:
+          'First phase — turning the nine-chapter concept on this pack into signed-off designs: concept art per hole, sculpt studies, paint schemes, bill of materials.',
+        lines: [{ item: 'Concept + design package', amount: 'from £8k' }],
+      },
+      {
+        name: 'Full Build — Workshop',
+        total: '£TBC',
+        blurb:
+          'Second phase — full build in our workshop once the designs are signed off. Delivered ready to install. Confirmed cost on brief sign-off.',
+        lines: [
+          { item: '9 bespoke themed holes', amount: 'from £85k' },
+          { item: 'Paint + sculpts', amount: 'from £25k' },
+          { item: 'Equipment pack', amount: '£5k' },
+          { item: 'Container delivery', amount: '£5k' },
+        ],
+      },
+      {
+        name: 'Full Build · Stored · Installed',
+        total: '£TBC',
+        blurb:
+          'Add storage, install and delivery to a London venue of your choice, ready for events — same structure as the London course Option 3.',
+        lines: [
+          { item: 'Continued storage', amount: '£7k' },
+          { item: 'Handling + workshop time', amount: '£5k' },
+          { item: 'Install (London)', amount: '£5k' },
+          { item: 'Delivery (London)', amount: '£5k' },
+        ],
+      },
+    ],
+    footnote:
+      'Concept-stage pricing. New-build course, not second-hand, so the full build price is materially higher than the London course figures. Final numbers confirmed when the 9 hole designs are signed off.',
+  },
+}

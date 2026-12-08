@@ -23,6 +23,15 @@ const TABS = [
   { id: 'costs', label: 'Costs' },
 ]
 
+// A design can opt out of the "photos" tab (unbuilt concept decks have
+// nothing to photograph). We hide the tab when the design has no
+// photos.holes array, or an explicit photos: false flag.
+function visibleTabs(fallback) {
+  const hasPhotos =
+    fallback?.photos !== false && Array.isArray(fallback?.photos?.holes) && fallback.photos.holes.length > 0
+  return hasPhotos ? TABS : TABS.filter((t) => t.id !== 'photos')
+}
+
 // The first design in a client's designs[] keeps the historical flat
 // CMS keys (present.<slug>.X) so existing inline edits survive.
 // Additional designs are scoped under their id (present.<slug>.<id>.X)
@@ -163,7 +172,12 @@ export default function Presentation({ slug: slugProp }) {
         <div style={{ maxWidth: 1180, margin: '0 auto' }}>
           <div key={`${effectiveDesignId}-${active}`} className="fade-up">
             {active === 'intro' && <IntroTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />}
-            {active === 'photos' && <PhotosTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />}
+            {active === 'photos' && fallback?.photos !== false && Array.isArray(fallback?.photos?.holes) && fallback.photos.holes.length > 0 && (
+              <PhotosTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />
+            )}
+            {active === 'photos' && !(fallback?.photos !== false && Array.isArray(fallback?.photos?.holes) && fallback.photos.holes.length > 0) && (
+              <IntroTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />
+            )}
             {active === 'holes' && <HolesTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />}
             {active === 'scale' && <ScaleTab slug={slug} keyBase={keyBase} fallback={fallback} onImage={setLightbox} />}
             {active === 'costs' && <CostsTab slug={slug} keyBase={keyBase} fallback={fallback} />}
@@ -525,7 +539,7 @@ function Header({ slug, keyBase, client, fallback, active, setActive, multi, onP
           justifyContent: 'center',
         }}
       >
-        {TABS.map((t) => {
+        {visibleTabs(fallback).map((t) => {
           const on = t.id === active
           return (
             <button

@@ -4,7 +4,7 @@
 // design they want to view. Add a client by appending an entry and
 // sharing wackyworks.co.uk/present/<slug> with their access code.
 import { londonCourseDesign } from './designs/londonCourse.js'
-import { musicNinetiesCourseDesign } from './designs/musicNinetiesCourse.js'
+import { hitAfterHitDesign } from './designs/hitAfterHit.js'
 
 export const PRESENTATIONS = {
   'live-nation': {
@@ -16,7 +16,7 @@ export const PRESENTATIONS = {
       'We have put together two concept directions for Live Nation. Open either to view the full proposal — hole breakdown, scale, costs. Switch between them any time from the header.',
     // First design = default; its CMS keys stay un-namespaced so
     // existing inline edits for the London course are preserved.
-    designs: [londonCourseDesign, musicNinetiesCourseDesign],
+    designs: [londonCourseDesign, hitAfterHitDesign],
   },
 }
 
