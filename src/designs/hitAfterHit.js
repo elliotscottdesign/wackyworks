@@ -183,7 +183,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
           'Full build in our workshop. The 9 holes are painted and finished to scale to match the artwork in this pack, with the equipment pack included. Delivered ready to install.',
         lines: [
           { item: 'New course · 9 holes painted and to scale as per artwork', amount: '£65k' },
-          { item: 'Equipment pack', amount: '£5k' },
+          { item: 'Equipment pack', optional: true, amount: '£5k' },
           { item: 'Delivery', amount: 'TBD' },
         ],
       },

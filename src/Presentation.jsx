@@ -1116,8 +1116,74 @@ function CostsTab({ slug, keyBase, fallback }) {
         </section>
       )}
 
+      <SectionHead slug={slug} keyBase={keyBase}
+        eyebrowKey={`${keyBase}.costs.eyebrow`}
+        eyebrowFallback={fallback.costs.eyebrow}
+        titleKey={`${keyBase}.costs.headline`}
+        titleFallback={fallback.costs.headline}
+        introKey={`${keyBase}.costs.body`}
+        introFallback={fallback.costs.body}
+      />
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 18 }}>
+        {fallback.costs.packages.map((p, i) => {
+          const n = i + 1
+          return (
+            <div
+              key={n}
+              style={{
+                background: i === 1 ? 'rgba(200, 241, 58, 0.06)' : 'var(--ink-2)',
+                border: i === 1 ? '1px solid rgba(200, 241, 58, 0.35)' : '1px solid var(--line)',
+                borderRadius: 14,
+                padding: '22px 22px 24px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 14,
+              }}
+            >
+              <div>
+                <div style={{ fontSize: 11, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--lime)' }}>
+                  Option {n}
+                </div>
+                <h3 className="display" style={{ fontSize: 22, color: 'var(--cream)', marginTop: 4 }}>
+                  <Editable k={`${keyBase}.costs.pkg_${n}.name`}>
+                    {c(`${keyBase}.costs.pkg_${n}.name`, p.name)}
+                  </Editable>
+                </h3>
+              </div>
+              <div>
+                <div className="display" style={{ fontSize: 44, color: 'var(--cream)', lineHeight: 1 }}>
+                  <Editable k={`${keyBase}.costs.pkg_${n}.total`}>
+                    {c(`${keyBase}.costs.pkg_${n}.total`, p.total)}
+                  </Editable>
+                </div>
+                <div style={{ fontSize: 12, color: 'var(--cream-dim)', marginTop: 4 }}>+ VAT</div>
+              </div>
+              <div style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55 }}>
+                <Editable k={`${keyBase}.costs.pkg_${n}.blurb`} multiline>
+                  {c(`${keyBase}.costs.pkg_${n}.blurb`, p.blurb)}
+                </Editable>
+              </div>
+              {p.lines && p.lines.length > 0 && (
+                <ul style={{ listStyle: 'none', display: 'grid', gap: 7, paddingTop: 12, borderTop: '1px solid var(--line)' }}>
+                  {p.lines.map((l, li) => (
+                    <li key={li} style={{ display: 'flex', justifyContent: 'space-between', gap: 10, fontSize: 13 }}>
+                      <span style={{ color: 'var(--cream-dim)' }}>
+                        {l.item}
+                        {l.optional && (
+                          <span style={{ color: 'var(--lime)', marginLeft: 6 }}>(Optional)</span>
+                        )}
+                      </span>
+                      <span style={{ color: 'var(--cream)', whiteSpace: 'nowrap' }}>{l.amount}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )
+        })}
+      </div>
       {barContainer && (
-        <section style={{ marginBottom: 48 }}>
+        <section style={{ marginTop: 36 }}>
           <div className="eyebrow" style={{ marginBottom: 10 }}>
             <Editable k={`${keyBase}.costs.barcontainer.eyebrow`}>
               {c(`${keyBase}.costs.barcontainer.eyebrow`, barContainer.eyebrow)}
@@ -1174,68 +1240,6 @@ function CostsTab({ slug, keyBase, fallback }) {
           </div>
         </section>
       )}
-
-      <SectionHead slug={slug} keyBase={keyBase}
-        eyebrowKey={`${keyBase}.costs.eyebrow`}
-        eyebrowFallback={fallback.costs.eyebrow}
-        titleKey={`${keyBase}.costs.headline`}
-        titleFallback={fallback.costs.headline}
-        introKey={`${keyBase}.costs.body`}
-        introFallback={fallback.costs.body}
-      />
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 18 }}>
-        {fallback.costs.packages.map((p, i) => {
-          const n = i + 1
-          return (
-            <div
-              key={n}
-              style={{
-                background: i === 1 ? 'rgba(200, 241, 58, 0.06)' : 'var(--ink-2)',
-                border: i === 1 ? '1px solid rgba(200, 241, 58, 0.35)' : '1px solid var(--line)',
-                borderRadius: 14,
-                padding: '22px 22px 24px',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: 14,
-              }}
-            >
-              <div>
-                <div style={{ fontSize: 11, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--lime)' }}>
-                  Option {n}
-                </div>
-                <h3 className="display" style={{ fontSize: 22, color: 'var(--cream)', marginTop: 4 }}>
-                  <Editable k={`${keyBase}.costs.pkg_${n}.name`}>
-                    {c(`${keyBase}.costs.pkg_${n}.name`, p.name)}
-                  </Editable>
-                </h3>
-              </div>
-              <div>
-                <div className="display" style={{ fontSize: 44, color: 'var(--cream)', lineHeight: 1 }}>
-                  <Editable k={`${keyBase}.costs.pkg_${n}.total`}>
-                    {c(`${keyBase}.costs.pkg_${n}.total`, p.total)}
-                  </Editable>
-                </div>
-                <div style={{ fontSize: 12, color: 'var(--cream-dim)', marginTop: 4 }}>+ VAT</div>
-              </div>
-              <div style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55 }}>
-                <Editable k={`${keyBase}.costs.pkg_${n}.blurb`} multiline>
-                  {c(`${keyBase}.costs.pkg_${n}.blurb`, p.blurb)}
-                </Editable>
-              </div>
-              {p.lines && p.lines.length > 0 && (
-                <ul style={{ listStyle: 'none', display: 'grid', gap: 7, paddingTop: 12, borderTop: '1px solid var(--line)' }}>
-                  {p.lines.map((l, li) => (
-                    <li key={li} style={{ display: 'flex', justifyContent: 'space-between', gap: 10, fontSize: 13 }}>
-                      <span style={{ color: 'var(--cream-dim)' }}>{l.item}</span>
-                      <span style={{ color: 'var(--cream)', whiteSpace: 'nowrap' }}>{l.amount}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          )
-        })}
-      </div>
       {fallback.costs.paymentSchedule && (
         <div
           style={{
