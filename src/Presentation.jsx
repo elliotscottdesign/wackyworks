@@ -1191,7 +1191,7 @@ function CostsTab({ slug, keyBase, fallback }) {
           >
             {fallback.costs.paymentSchedule.headline}
           </h3>
-          <p style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55, marginBottom: 18 }}>
+          <p style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55, marginBottom: 18, whiteSpace: 'pre-wrap' }}>
             {fallback.costs.paymentSchedule.intro}
           </p>
           <ul style={{ listStyle: 'none', display: 'grid', gap: 10 }}>

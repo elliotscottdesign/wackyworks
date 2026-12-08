@@ -185,7 +185,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       eyebrow: 'Payment schedule',
       headline: 'Paid in four equal tranches',
       intro:
-        'Build (£70k) and Bar & Container (£25k) are combined for a total of £95k + VAT and paid in four equal tranches of 25%. Each tranche is £23,750 + £4,750 VAT = £28,500. Delivery is quoted and invoiced separately once the destination is confirmed.',
+        'Build (£70k) and Bar & Container (£25k) are combined for a total of £95k + VAT and paid in four equal tranches of 25%. Each tranche is £23,750 + £4,750 VAT = £28,500. Delivery is quoted and invoiced separately once the destination is confirmed.\n\nThe holding deposit locks off stock and workshop time. 2027 is a busy season for us in the run-up to summer, so getting the first tranche in early locks the build into the calendar and makes sure projects don\'t overlap.',
       tranches: [
         {
           pct: '25%',
