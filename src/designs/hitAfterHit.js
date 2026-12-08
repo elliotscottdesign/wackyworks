@@ -1,4 +1,4 @@
-// "Hit After Hit" — a 9-hole crazy golf course themed around a
+// "Hit After Hit", a 9-hole crazy golf course themed around a
 // musician's journey through the late 1980s. Nine holes walk the
 // player from the first spark of inspiration all the way through to
 // headlining a festival. Art direction is classic late-80s LP sleeve:
@@ -40,7 +40,7 @@ The ninth and final hole puts you centre stage, beneath the spotlights, in front
 Nine holes. Nine chapters. One journey to rock stardom.`,
   },
 
-  // No built photos yet — the design hides the "The Course" tab when
+  // No built photos yet, the design hides the "The Course" tab when
   // this is false. Once we have real on-site shots, flip to an object
   // with intro + holes[] in the same shape as londonCourse.js.
   photos: false,
@@ -68,21 +68,21 @@ Nine holes. Nine chapters. One journey to rock stardom.`,
         catalogueTitle: 'Big Loop + Ramp',
         name: 'The Synthesiser',
         image: art('h3-synth.png'),
-        copy: 'The synthesiser brings the song to life. A big-loop obstacle re-skinned as an analogue Moog with patch cables, oscillators and envelopes — the ball runs down a piano-key ramp into the fairway.',
+        copy: 'The synthesiser brings the song to life. A big-loop obstacle re-skinned as an analogue Moog with patch cables, oscillators and envelopes, the ball runs down a piano-key ramp into the fairway.',
       },
       {
         n: 4,
         catalogueTitle: 'Shooter Deck',
         name: 'The Recording Studio',
         image: art('h4-mixing-desk.png'),
-        copy: 'Into the studio. A shooter-deck hole themed as a vintage mixing console — faders, VU meters, patch bays. Players have to navigate the ball through the maze of the desk to perfect the mix and reach the hole.',
+        copy: 'Into the studio. A shooter-deck hole themed as a vintage mixing console, faders, VU meters, patch bays. Players have to navigate the ball through the maze of the desk to perfect the mix and reach the hole.',
       },
       {
         n: 5,
         catalogueTitle: '½ Pipe',
         name: 'Heard on a Boom Box',
         image: art('h5-boombox.png'),
-        copy: 'Bootlegs on a boom box get you famous — the whole neighbourhood is suddenly singing along. Players swoop the ball across two opposing ramps, a giant cassette tape on one side and a chrome 80s boombox on the other. Playing the angles is critical; misjudge it and the ball rests in a trap space, back at the start. Same gameplay as the ½ pipe on the London course, re-skinned for the street.',
+        copy: 'Bootlegs on a boom box get you famous, the whole neighbourhood is suddenly singing along. Players swoop the ball across two opposing ramps, a giant cassette tape on one side and a chrome 80s boombox on the other. Playing the angles is critical; misjudge it and the ball rests in a trap space, back at the start. Same gameplay as the ½ pipe on the London course, re-skinned for the street.',
       },
       {
         n: 6,
@@ -96,14 +96,14 @@ Nine holes. Nine chapters. One journey to rock stardom.`,
         catalogueTitle: 'Big Ramp + Ball Runs',
         name: 'The Tour Bus',
         image: art('h7-tour-bus.webp'),
-        copy: 'Fanbase growing — time to hit the road. A big-ramp fairway dressed as a motorway, with an ON TOUR sign — London · Manchester · Glasgow — and a tour bus rolling toward the next city.',
+        copy: 'Fanbase growing, time to hit the road. A big-ramp fairway dressed as a motorway, with an ON TOUR sign, London · Manchester · Glasgow, and a tour bus rolling toward the next city.',
       },
       {
         n: 8,
         catalogueTitle: 'Big Ramps',
         name: 'Top of the Festival Poster',
         image: art('h8-festival-poster.png'),
-        copy: 'Your name finally appears at the top of the bill. A big-ramp hole with a towering festival poster as the backdrop — HEADLINER in distressed red type, line-up stacked below, tickets on sale now.',
+        copy: 'Your name finally appears at the top of the bill. A big-ramp hole with a towering festival poster as the backdrop, HEADLINER in distressed red type, line-up stacked below, tickets on sale now.',
       },
       {
         n: 9,
@@ -120,7 +120,7 @@ Nine holes. Nine chapters. One journey to rock stardom.`,
     headline: 'Same modular build · 1980s cosmic art direction on top',
     body: `Each hole averages 6m², a 9-hole course fits comfortably into 80–150m² depending on circulation and theming.
 
-Shares the same modular obstacle library as the London course, so the engineering, pallets, install crew and timeline carry over. The 80s art direction — airbrush skies, flaming chrome type, vinyl UFOs, lasers, pyrotechnics — is applied on top during the paint and sculpt phase.`,
+Shares the same modular obstacle library as the London course, so the engineering, pallets, install crew and timeline carry over. The 80s art direction, airbrush skies, flaming chrome type, vinyl UFOs, lasers, pyrotechnics, is applied on top during the paint and sculpt phase.`,
     planImage: art('layout-plan-top.webp'),
     planIsoImage: art('layout-plan-iso.webp'),
     dimensions: '10m × 20m pitch',
@@ -142,7 +142,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     priceNote: {
       headline: 'A full ColorWorx package, at a discounted price',
       body:
-        'This is the full ColorWorx package — every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. It also includes the 9 themed drinks barrels, hand-painted at no extra cost — they are being redone in the workshop anyway. This discounted price is only valid if the first deposit is paid before January 2027.',
+        'This is the full ColorWorx package, every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. It also includes the 9 themed drinks barrels, hand-painted at no extra cost, they are being redone in the workshop anyway. This discounted price is only valid if the first deposit is paid before January 2027.',
     },
     deliverables: {
       eyebrow: 'What you get',
@@ -167,6 +167,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
         '1 × cocktail station',
         '1 × bar top',
         'Front bar',
+        'Front access hatch',
         '2 × fridges',
         'Liquor bottles, counters + shelves',
         'Water in & out',
@@ -177,7 +178,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     },
     packages: [
       {
-        name: 'Full Build — Workshop',
+        name: 'Full Build, Workshop',
         total: '£70k + delivery',
         blurb:
           'Full build in our workshop. The 9 holes are painted and finished to scale to match the artwork in this pack, with the equipment pack included. Delivered ready to install.',

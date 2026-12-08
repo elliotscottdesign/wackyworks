@@ -13,7 +13,7 @@ export const PRESENTATIONS = {
     tagline: 'Two course designs. One access code.',
     chooserHeadline: 'Pick a course design',
     chooserBody:
-      'We have put together two concept directions for Live Nation. Open either to view the full proposal — hole breakdown, scale, costs. Switch between them any time from the header.',
+      'We have put together two concept directions for Live Nation. Open either to view the full proposal, hole breakdown, scale, costs. Switch between them any time from the header.',
     // First design = default; its CMS keys stay un-namespaced so
     // existing inline edits for the London course are preserved.
     designs: [londonCourseDesign, hitAfterHitDesign],

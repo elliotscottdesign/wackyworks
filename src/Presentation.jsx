@@ -71,7 +71,7 @@ export default function Presentation({ slug: slugProp }) {
     }
   })
 
-  // Design selection — URL ?design=<id> overrides, else sessionStorage,
+  // Design selection, URL ?design=<id> overrides, else sessionStorage,
   // else null (show chooser when there are multiple designs).
   const designStorageKey = `wackyworks.present.${slug}.design`
   const urlDesignId = searchParams.get('design') || ''
@@ -580,8 +580,8 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
   return (
     <div>
       {/* Two-column on desktop (copy left, portrait video right).
-          Stacks to single column on narrow screens — copy first,
-          video below — because source order is copy → video. */}
+          Stacks to single column on narrow screens, copy first,
+          video below, because source order is copy → video. */}
       <div
         style={{
           display: 'grid',
@@ -590,7 +590,7 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
           alignItems: 'start',
         }}
       >
-        {/* LEFT — copy column */}
+        {/* LEFT, copy column */}
         <div>
           <div className="eyebrow">
             <Editable k={`${keyBase}.intro.eyebrow`}>
@@ -628,7 +628,7 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
           </Editable>
         </div>
 
-        {/* RIGHT — portrait media. Video wins if set, else still image. */}
+        {/* RIGHT, portrait media. Video wins if set, else still image. */}
         {heroVideo ? (
           <figure
             style={{
@@ -672,7 +672,7 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
 
 // Autoplay-on-load video. `autoplay` alone fails on some browsers
 // (Safari throttles until user interaction, Chrome occasionally
-// defers). Calling play() explicitly on mount — while muted — forces
+// defers). Calling play() explicitly on mount, while muted, forces
 // playback the moment the element is in the DOM.
 function HeroVideo({ src, poster }) {
   const ref = useRef(null)
@@ -943,7 +943,7 @@ function ScaleTab({ slug, keyBase, fallback, onImage }) {
         >
           <EditableImage k={`${keyBase}.scale.plan_image`} aspect="16/9" currentValue={planRaw}>
             <div style={{ aspectRatio: '16 / 9', background: '#eaf3e6', overflow: 'hidden' }}>
-              <img src={planD.src} alt="Course plan — top view" style={imgStyle(planD)} />
+              <img src={planD.src} alt="Course plan, top view" style={imgStyle(planD)} />
             </div>
           </EditableImage>
           <figcaption style={{ padding: '10px 14px', fontSize: 12, color: 'var(--cream-dim)', background: 'var(--ink-2)' }}>
@@ -957,7 +957,7 @@ function ScaleTab({ slug, keyBase, fallback, onImage }) {
           >
             <EditableImage k={`${keyBase}.scale.plan_iso_image`} aspect="16/9" currentValue={isoRaw}>
               <div style={{ aspectRatio: '16 / 9', background: '#eaf3e6', overflow: 'hidden' }}>
-                <img src={isoD.src} alt="Course plan — isometric view" style={imgStyle(isoD)} />
+                <img src={isoD.src} alt="Course plan, isometric view" style={imgStyle(isoD)} />
               </div>
             </EditableImage>
             <figcaption style={{ padding: '10px 14px', fontSize: 12, color: 'var(--cream-dim)', background: 'var(--ink-2)' }}>

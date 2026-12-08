@@ -1,7 +1,7 @@
 // Reusable "London Course" design template. Imported by any client
 // presentation that wants to offer this as one of their design
 // options. All imagery lives under /public/present/live-nation/ and
-// /public/present/holes/ — if a client pulls photos of their own
+// /public/present/holes/, if a client pulls photos of their own
 // build, pass them as overrides from the client's presentation entry.
 const borough = (f) => `/present/live-nation/${f}`
 const hole = (n) => `/present/holes/hole-${String(n).padStart(2, '0')}.jpg`
@@ -151,6 +151,7 @@ Delivery, stacking order and bar fit-out are all handled by Wacky Works. When th
         '1 × cocktail station',
         '1 × bar top',
         'Front bar',
+        'Front access hatch',
         '2 × fridges',
         'Liquor bottles, counters + shelves',
         'Water in & out',
