@@ -137,7 +137,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
 
   costs: {
     eyebrow: 'Investment',
-    headline: 'Pricing for a new-build Hit After Hit course',
+    headline: 'Pricing for a Hit After Hit course',
     body: `All prices exclude VAT. The nine holes are built new in our workshop, painted and finished to scale to match the artwork in this pack. Delivered ready to install.`,
     priceNote: {
       headline: 'A full ColorWorx package, at a discounted price',
