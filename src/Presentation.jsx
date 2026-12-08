@@ -846,6 +846,28 @@ function HolesTab({ slug, keyBase, fallback, onImage }) {
           )
         })}
       </div>
+      <p
+        style={{
+          marginTop: 40,
+          padding: '22px 24px',
+          borderTop: '1px solid var(--line)',
+          borderBottom: '1px solid var(--line)',
+          fontSize: 17,
+          lineHeight: 1.5,
+          color: 'var(--cream)',
+          textAlign: 'center',
+          maxWidth: 820,
+          marginLeft: 'auto',
+          marginRight: 'auto',
+        }}
+      >
+        <Editable k={`${keyBase}.holes.disclaimer`} multiline>
+          {c(
+            `${keyBase}.holes.disclaimer`,
+            'These are concept art pictures and not final deliverable artworks. The course is handmade and hand-painted, so some variables will be present.'
+          )}
+        </Editable>
+      </p>
     </div>
   )
 }
