@@ -141,7 +141,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       eyebrow: 'What you get',
       headline: 'Deliverables',
       items: [
-        '9 bespoke Hit After Hit holes, sculpted and hand-painted in late-80s LP sleeve style',
+        '9 bespoke Hit After Hit holes, hand-painted in late-80s LP sleeve style',
         'Painted drinks barrels for each hole, themed to that chapter',
         'Club rack',
         'House rules sign',
