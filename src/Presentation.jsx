@@ -1112,6 +1112,41 @@ function CostsTab({ slug, keyBase, fallback }) {
                 ))}
               </ul>
             </Editable>
+            {deliverables.optionalPackItems && deliverables.optionalPackItems.length > 0 && (
+              <>
+                <div
+                  style={{
+                    marginTop: 18,
+                    paddingTop: 14,
+                    borderTop: '1px solid var(--line)',
+                    fontSize: 12,
+                    letterSpacing: '0.18em',
+                    textTransform: 'uppercase',
+                    color: 'var(--lime)',
+                    fontWeight: 700,
+                    marginBottom: 10,
+                  }}
+                >
+                  <Editable k={`${keyBase}.costs.deliverables.optional_label`}>
+                    {c(`${keyBase}.costs.deliverables.optional_label`, deliverables.optionalPackLabel || 'Optional Equipment Pack')}
+                  </Editable>
+                </div>
+                <Editable k={`${keyBase}.costs.deliverables.optional_items`} multiline>
+                  <ul style={{ listStyle: 'none', display: 'grid', gap: 10, margin: 0, padding: 0 }}>
+                    {(c(`${keyBase}.costs.deliverables.optional_items`, deliverables.optionalPackItems.join('\n'))
+                      .split('\n')
+                      .map((s) => s.trim())
+                      .filter(Boolean)
+                    ).map((item, i) => (
+                      <li key={i} style={{ display: 'flex', gap: 12, alignItems: 'flex-start', color: 'var(--cream)', fontSize: 15, lineHeight: 1.55 }}>
+                        <span style={{ color: 'var(--lime)', flexShrink: 0, lineHeight: 1.55 }}>◆</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Editable>
+              </>
+            )}
           </div>
         </section>
       )}

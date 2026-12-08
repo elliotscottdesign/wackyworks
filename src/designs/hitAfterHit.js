@@ -150,6 +150,9 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       items: [
         '9 bespoke Hit After Hit holes, hand-painted in late-80s LP sleeve style',
         '9 themed drinks barrels, one per hole, hand-painted and included at no extra cost',
+      ],
+      optionalPackLabel: 'Optional Equipment Pack',
+      optionalPackItems: [
         'Club rack',
         'House rules sign',
         'Scorecard design (Hit After Hit art direction)',
