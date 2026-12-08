@@ -142,7 +142,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     priceNote: {
       headline: 'A full ColorWorx package, at a discounted price',
       body:
-        'This is the full ColorWorx package, every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. It also includes the 9 themed drinks barrels, hand-painted at no extra cost, they are being redone in the workshop anyway. This discounted price is only valid if the first deposit is paid before January 2027.',
+        'This is the full ColorWorx package, every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. It also includes the 9 themed drinks barrels, hand-painted at no extra cost. This discounted price is only valid if the first deposit is paid before January 2027.',
     },
     deliverables: {
       eyebrow: 'What you get',
