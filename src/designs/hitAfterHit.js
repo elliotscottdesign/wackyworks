@@ -142,14 +142,14 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     priceNote: {
       headline: 'A full ColorWorx package, at a discounted price',
       body:
-        'This is the full ColorWorx package — every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. This discounted price is only valid if the first deposit is paid before January 2027.',
+        'This is the full ColorWorx package — every one of the nine holes built, painted and finished to the artwork in this pack. The price is discounted because the build uses some second-hand equipment. It also includes the 9 themed drinks barrels, hand-painted at no extra cost — they are being redone in the workshop anyway. This discounted price is only valid if the first deposit is paid before January 2027.',
     },
     deliverables: {
       eyebrow: 'What you get',
       headline: 'Deliverables',
       items: [
         '9 bespoke Hit After Hit holes, hand-painted in late-80s LP sleeve style',
-        'Painted drinks barrels for each hole, themed to that chapter',
+        '9 themed drinks barrels, one per hole, hand-painted and included at no extra cost',
         'Club rack',
         'House rules sign',
         'Scorecard design (Hit After Hit art direction)',
