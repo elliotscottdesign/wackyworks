@@ -599,12 +599,28 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
           </div>
           <h1
             className="display"
-            style={{ fontSize: 'clamp(32px, 4.5vw, 52px)', lineHeight: 1.05, margin: '14px 0 22px', color: 'var(--cream)' }}
+            style={{ fontSize: 'clamp(32px, 4.5vw, 52px)', lineHeight: 1.05, margin: '14px 0 10px', color: 'var(--cream)' }}
           >
             <Editable k={`${keyBase}.intro.headline`}>
               {c(`${keyBase}.intro.headline`, fallback.intro.headline)}
             </Editable>
           </h1>
+          {(fallback.intro.subhead || c(`${keyBase}.intro.subhead`, '')) && (
+            <div
+              className="display"
+              style={{
+                fontSize: 'clamp(16px, 1.8vw, 22px)',
+                lineHeight: 1.15,
+                color: 'var(--cream-dim)',
+                margin: '0 0 22px',
+                letterSpacing: '0.01em',
+              }}
+            >
+              <Editable k={`${keyBase}.intro.subhead`}>
+                {c(`${keyBase}.intro.subhead`, fallback.intro.subhead || '')}
+              </Editable>
+            </div>
+          )}
           <Editable k={`${keyBase}.intro.body`} multiline>
             <div style={{ whiteSpace: 'pre-wrap', color: 'var(--cream)', opacity: 0.92, fontSize: 16, lineHeight: 1.6 }}>
               {body}

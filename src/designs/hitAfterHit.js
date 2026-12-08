@@ -23,7 +23,8 @@ export const hitAfterHitDesign = {
 
   intro: {
     eyebrow: 'Private presentation',
-    headline: 'Hit After Hit · from bedroom to main stage',
+    headline: 'Hit After Hit',
+    subhead: 'From bedroom to main stage',
     body: `It's the 1980s. Music is recorded on tape, released on vinyl and played loud. Every great artist starts somewhere, and this is where your story begins.
 
 Hit After Hit is a nine-hole mini golf experience that follows the journey of an aspiring musician, from their first moment of inspiration to the bright lights of the main stage.
