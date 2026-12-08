@@ -134,9 +134,9 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
   },
 
   costs: {
-    eyebrow: 'Investment · concept quote',
+    eyebrow: 'Investment',
     headline: 'Pricing for a new-build Hit After Hit course',
-    body: `All prices exclude VAT. Indicative concept pricing — firmed up once the hole designs are signed off.`,
+    body: `All prices exclude VAT. The nine holes are built new in our workshop, painted and finished to scale to match the artwork in this pack.`,
     deliverables: {
       eyebrow: 'What you get',
       headline: 'Deliverables',
@@ -178,22 +178,22 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       },
       {
         name: 'Full Build — Workshop',
-        total: '£TBC',
+        total: '£75k',
         blurb:
-          'Second phase — full build in our workshop once the designs are signed off. Delivered ready to install. Confirmed cost on brief sign-off.',
+          'Second phase — full build in our workshop once the designs are signed off. Delivered ready to install.',
         lines: [
-          { item: '9 bespoke themed holes', amount: 'from £85k' },
-          { item: 'Paint + sculpts', amount: 'from £25k' },
+          { item: 'New course · 9 holes painted and to scale as per artwork', amount: '£65k' },
           { item: 'Equipment pack', amount: '£5k' },
           { item: 'Container delivery', amount: '£5k' },
         ],
       },
       {
         name: 'Full Build · Stored · Installed',
-        total: '£TBC',
+        total: '£87k',
         blurb:
           'Add storage, install and delivery to a London venue of your choice, ready for events — same structure as the London course Option 3.',
         lines: [
+          { item: 'New course · 9 holes painted and to scale as per artwork', amount: '£65k' },
           { item: 'Continued storage', amount: '£7k' },
           { item: 'Handling + workshop time', amount: '£5k' },
           { item: 'Install (London)', amount: '£5k' },
@@ -202,6 +202,6 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       },
     ],
     footnote:
-      'Concept-stage pricing. New-build course, not second-hand, so the full build price is materially higher than the London course figures. Final numbers confirmed when the 9 hole designs are signed off.',
+      'New-build course, painted to scale as per the artwork in this pack. Bar & Container is an optional add-on (£25k, see above).',
   },
 }
