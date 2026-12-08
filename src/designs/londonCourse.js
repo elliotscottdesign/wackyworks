@@ -157,7 +157,6 @@ Delivery, stacking order and bar fit-out are all handled by Wacky Works. When th
         'Water in & out',
         'Power in on fuseboard',
         'Bar sign',
-        'Container exterior theme-painted both sides',
       ],
     },
     packages: [
