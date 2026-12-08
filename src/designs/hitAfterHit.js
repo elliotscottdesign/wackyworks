@@ -136,7 +136,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
   costs: {
     eyebrow: 'Investment',
     headline: 'Pricing for a new-build Hit After Hit course',
-    body: `All prices exclude VAT. The nine holes are built new in our workshop, painted and finished to scale to match the artwork in this pack.`,
+    body: `All prices exclude VAT. The nine holes are built new in our workshop, painted and finished to scale to match the artwork in this pack. Delivered ready to install.`,
     deliverables: {
       eyebrow: 'What you get',
       headline: 'Deliverables',
@@ -170,38 +170,18 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     },
     packages: [
       {
-        name: 'Concept + Design Development',
-        total: '£TBC',
-        blurb:
-          'First phase — turning the nine-chapter concept on this pack into signed-off designs: concept art per hole, sculpt studies, paint schemes, bill of materials.',
-        lines: [{ item: 'Concept + design package', amount: 'from £8k' }],
-      },
-      {
         name: 'Full Build — Workshop',
-        total: '£75k',
+        total: '£70k + delivery',
         blurb:
-          'Second phase — full build in our workshop once the designs are signed off. Delivered ready to install.',
+          'Full build in our workshop. The 9 holes are painted and finished to scale to match the artwork in this pack, with the equipment pack included. Delivered ready to install.',
         lines: [
           { item: 'New course · 9 holes painted and to scale as per artwork', amount: '£65k' },
           { item: 'Equipment pack', amount: '£5k' },
-          { item: 'Container delivery', amount: '£5k' },
-        ],
-      },
-      {
-        name: 'Full Build · Stored · Installed',
-        total: '£87k',
-        blurb:
-          'Add storage, install and delivery to a London venue of your choice, ready for events — same structure as the London course Option 3.',
-        lines: [
-          { item: 'New course · 9 holes painted and to scale as per artwork', amount: '£65k' },
-          { item: 'Continued storage', amount: '£7k' },
-          { item: 'Handling + workshop time', amount: '£5k' },
-          { item: 'Install (London)', amount: '£5k' },
-          { item: 'Delivery (London)', amount: '£5k' },
+          { item: 'Delivery', amount: 'TBD' },
         ],
       },
     ],
     footnote:
-      'New-build course, painted to scale as per the artwork in this pack. Bar & Container is an optional add-on (£25k, see above).',
+      'New-build course, painted to scale as per the artwork in this pack. Delivery quoted separately once the destination is confirmed. Bar & Container is an optional add-on (£25k, see above).',
   },
 }
