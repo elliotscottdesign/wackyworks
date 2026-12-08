@@ -1172,6 +1172,84 @@ function CostsTab({ slug, keyBase, fallback }) {
           )
         })}
       </div>
+      {fallback.costs.paymentSchedule && (
+        <div
+          style={{
+            marginTop: 36,
+            padding: 24,
+            borderRadius: 16,
+            background: 'var(--ink-2)',
+            border: '1px solid var(--line)',
+          }}
+        >
+          <div className="eyebrow" style={{ marginBottom: 8 }}>
+            {fallback.costs.paymentSchedule.eyebrow}
+          </div>
+          <h3
+            className="display"
+            style={{ fontSize: 24, color: 'var(--cream)', lineHeight: 1.05, marginBottom: 10 }}
+          >
+            {fallback.costs.paymentSchedule.headline}
+          </h3>
+          <p style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55, marginBottom: 18 }}>
+            {fallback.costs.paymentSchedule.intro}
+          </p>
+          <ul style={{ listStyle: 'none', display: 'grid', gap: 10 }}>
+            {fallback.costs.paymentSchedule.tranches.map((t, ti) => (
+              <li
+                key={ti}
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '54px 1fr auto',
+                  gap: 14,
+                  alignItems: 'baseline',
+                  padding: '12px 0',
+                  borderTop: ti === 0 ? '1px solid var(--line)' : 'none',
+                  borderBottom: '1px solid var(--line)',
+                }}
+              >
+                <span
+                  className="display"
+                  style={{ fontSize: 20, color: 'var(--lime)', lineHeight: 1 }}
+                >
+                  {t.pct}
+                </span>
+                <span style={{ color: 'var(--cream)', fontSize: 14 }}>{t.when}</span>
+                <span style={{ color: 'var(--cream)', fontSize: 14, textAlign: 'right' }}>
+                  <strong>{t.gross}</strong>
+                  <span style={{ color: 'var(--cream-dim)', marginLeft: 8, fontSize: 12 }}>
+                    ({t.net} {t.vat})
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <div
+            style={{
+              marginTop: 16,
+              display: 'grid',
+              gridTemplateColumns: '1fr auto',
+              gap: 14,
+              alignItems: 'baseline',
+              fontSize: 14,
+              color: 'var(--cream)',
+            }}
+          >
+            <span style={{ color: 'var(--cream-dim)' }}>
+              {fallback.costs.paymentSchedule.totalLabel}
+            </span>
+            <span style={{ textAlign: 'right' }}>
+              <strong style={{ color: 'var(--lime)' }}>
+                {fallback.costs.paymentSchedule.totalGross}
+              </strong>
+              <span style={{ color: 'var(--cream-dim)', marginLeft: 8, fontSize: 12 }}>
+                ({fallback.costs.paymentSchedule.totalNet}{' '}
+                {fallback.costs.paymentSchedule.totalVat})
+              </span>
+            </span>
+          </div>
+        </div>
+      )}
       <p style={{ color: 'var(--cream-dim)', fontSize: 13, marginTop: 20, fontStyle: 'italic', textAlign: 'center' }}>
         <Editable k={`${keyBase}.costs.footnote`} multiline>
           {c(`${keyBase}.costs.footnote`, fallback.costs.footnote)}

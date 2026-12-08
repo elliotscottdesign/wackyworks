@@ -181,6 +181,46 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
         ],
       },
     ],
+    paymentSchedule: {
+      eyebrow: 'Payment schedule',
+      headline: 'Paid in four equal tranches',
+      intro:
+        'Build cost of £70k is paid in four equal tranches of 25% + VAT. Each tranche is £17,500 + £3,500 VAT = £21,000. Delivery is quoted and invoiced separately once the destination is confirmed. Bar & Container, if taken, is scheduled alongside the build on the same four tranches.',
+      tranches: [
+        {
+          pct: '25%',
+          when: 'Holding deposit · before January 2027',
+          net: '£17,500',
+          vat: '+ £3,500 VAT',
+          gross: '£21,000',
+        },
+        {
+          pct: '25%',
+          when: 'Start of manufacture',
+          net: '£17,500',
+          vat: '+ £3,500 VAT',
+          gross: '£21,000',
+        },
+        {
+          pct: '25%',
+          when: 'Halfway through manufacture',
+          net: '£17,500',
+          vat: '+ £3,500 VAT',
+          gross: '£21,000',
+        },
+        {
+          pct: '25%',
+          when: 'On delivery',
+          net: '£17,500',
+          vat: '+ £3,500 VAT',
+          gross: '£21,000',
+        },
+      ],
+      totalLabel: 'Total build (ex. delivery)',
+      totalNet: '£70,000',
+      totalVat: '+ £14,000 VAT',
+      totalGross: '£84,000',
+    },
     footnote:
       'New-build course, painted to scale as per the artwork in this pack. Delivery quoted separately once the destination is confirmed. Bar & Container is an optional add-on (£25k, see above).',
   },
