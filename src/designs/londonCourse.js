@@ -148,7 +148,9 @@ Delivery, stacking order and bar fit-out are all handled by Wacky Works. When th
       priceNote: '+ VAT',
       intro: 'Theme-painted 40ft container (both sides) with a full interior bar fit-out, delivered ready to serve.',
       items: [
-        '2 × cocktail stations',
+        '1 × cocktail station',
+        '1 × bar top',
+        'Front bar',
         '2 × fridges',
         'Liquor bottles, counters + shelves',
         'Water in & out',
