@@ -637,13 +637,13 @@ function IntroTab({ slug, keyBase, fallback, onImage }) {
               overflow: 'hidden',
               border: '1px solid var(--line)',
               margin: 0,
-              maxWidth: 420,
+              maxWidth: fallback.heroAspect && fallback.heroAspect.startsWith('1') ? 560 : 420,
               justifySelf: 'center',
               width: '100%',
             }}
           >
-            <EditableImage k={`${keyBase}.hero_image`} aspect="9/16" currentValue={heroRaw}>
-              <div style={{ aspectRatio: '9 / 16', overflow: 'hidden', background: 'var(--ink-3)' }}>
+            <EditableImage k={`${keyBase}.hero_image`} aspect={fallback.heroAspect || '9/16'} currentValue={heroRaw}>
+              <div style={{ aspectRatio: (fallback.heroAspect || '9 / 16').replace('/', ' / '), overflow: 'hidden', background: 'var(--ink-3)' }}>
                 <img src={heroD.src} alt="" style={imgStyle(heroD)} />
               </div>
             </EditableImage>

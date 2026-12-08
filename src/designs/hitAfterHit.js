@@ -19,6 +19,7 @@ export const hitAfterHitDesign = {
 
   heroImage: art('poster.webp'),
   heroVideo: '',
+  heroAspect: '1 / 1',
 
   intro: {
     eyebrow: 'Private presentation',
