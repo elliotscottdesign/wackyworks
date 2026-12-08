@@ -119,8 +119,8 @@ Nine holes. Nine chapters. One journey to rock stardom.`,
     body: `Each hole averages 6m², a 9-hole course fits comfortably into 80–150m² depending on circulation and theming.
 
 Shares the same modular obstacle library as the London course, so the engineering, pallets, install crew and timeline carry over. The 80s art direction — airbrush skies, flaming chrome type, vinyl UFOs, lasers, pyrotechnics — is applied on top during the paint and sculpt phase.`,
-    planImage: '/present/live-nation/layout-plan-top.webp',
-    planIsoImage: '/present/live-nation/layout-plan-iso.webp',
+    planImage: art('layout-plan-top.webp'),
+    planIsoImage: art('layout-plan-iso.webp'),
     dimensions: '10m × 20m pitch',
     storage: {
       eyebrow: 'Storage & bar',
