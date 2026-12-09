@@ -181,7 +181,7 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
     packages: [
       {
         name: 'Full Build, Workshop',
-        total: '£70k + delivery',
+        total: '£65k + delivery',
         blurb:
           'Full build in our workshop. The 9 holes are painted and finished to scale to match the artwork in this pack, with the equipment pack included. Delivered ready to install.',
         lines: [
@@ -195,41 +195,41 @@ Delivery, stacking order and bar fit-out are handled by Wacky Works. When the co
       eyebrow: 'Payment schedule',
       headline: 'Paid in four equal tranches',
       intro:
-        'Build (£70k) and Bar & Container (£25k) are combined for a total of £95k + VAT and paid in four equal tranches of 25%. Each tranche is £23,750 + £4,750 VAT = £28,500. Delivery is quoted and invoiced separately once the destination is confirmed.\n\nThe holding deposit locks off stock and workshop time. 2027 is a busy season for us in the run-up to summer, so getting the first tranche in early locks the build into the calendar and makes sure projects don\'t overlap.',
+        'Build (£65k) and Bar & Container (£25k) are combined for a total of £90k + VAT and paid in four equal tranches of 25%. Each tranche is £22,500 + £4,500 VAT = £27,000. Delivery and the optional Equipment pack are quoted and invoiced separately.\n\nThe holding deposit locks off stock and workshop time. 2027 is a busy season for us in the run-up to summer, so getting the first tranche in early locks the build into the calendar and makes sure projects don\'t overlap.',
       tranches: [
         {
           pct: '25%',
           when: 'Holding deposit · before January 2027',
-          net: '£23,750',
-          vat: '+ £4,750 VAT',
-          gross: '£28,500',
+          net: '£22,500',
+          vat: '+ £4,500 VAT',
+          gross: '£27,000',
         },
         {
           pct: '25%',
           when: 'Start of manufacture',
-          net: '£23,750',
-          vat: '+ £4,750 VAT',
-          gross: '£28,500',
+          net: '£22,500',
+          vat: '+ £4,500 VAT',
+          gross: '£27,000',
         },
         {
           pct: '25%',
           when: 'Halfway through manufacture',
-          net: '£23,750',
-          vat: '+ £4,750 VAT',
-          gross: '£28,500',
+          net: '£22,500',
+          vat: '+ £4,500 VAT',
+          gross: '£27,000',
         },
         {
           pct: '25%',
           when: 'On delivery',
-          net: '£23,750',
-          vat: '+ £4,750 VAT',
-          gross: '£28,500',
+          net: '£22,500',
+          vat: '+ £4,500 VAT',
+          gross: '£27,000',
         },
       ],
       totalLabel: 'Total build + container (ex. delivery)',
-      totalNet: '£95,000',
-      totalVat: '+ £19,000 VAT',
-      totalGross: '£114,000',
+      totalNet: '£90,000',
+      totalVat: '+ £18,000 VAT',
+      totalGross: '£108,000',
     },
     footnote:
       'New-build course, painted to scale as per the artwork in this pack. Build and Bar & Container combined in the payment schedule above. Delivery quoted separately once the destination is confirmed.',

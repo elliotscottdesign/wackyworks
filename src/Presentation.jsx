@@ -1048,6 +1048,11 @@ function CostsTab({ slug, keyBase, fallback }) {
   const deliverables = fallback.costs?.deliverables
   const barContainer = fallback.costs?.barAndContainer
   const priceNote = fallback.costs?.priceNote
+  // Hit After Hit swaps the Archivo Black display face for Audiowide
+  // on numeric displays (package total, tranche %, grand total) so
+  // the big caps carry the 80s synth vibe of the artwork.
+  const synth = fallback.id === 'hit-after-hit'
+  const displayClass = synth ? 'display synth-caps' : 'display'
   return (
     <div>
       {priceNote && (
@@ -1186,7 +1191,7 @@ function CostsTab({ slug, keyBase, fallback }) {
                 </h3>
               </div>
               <div>
-                <div className="display" style={{ fontSize: 44, color: 'var(--cream)', lineHeight: 1 }}>
+                <div className={displayClass} style={{ fontSize: 44, color: 'var(--cream)', lineHeight: 1 }}>
                   <Editable k={`${keyBase}.costs.pkg_${n}.total`}>
                     {c(`${keyBase}.costs.pkg_${n}.total`, p.total)}
                   </Editable>
@@ -1312,7 +1317,7 @@ function CostsTab({ slug, keyBase, fallback }) {
                 }}
               >
                 <span
-                  className="display"
+                  className={displayClass}
                   style={{ fontSize: 20, color: 'var(--lime)', lineHeight: 1 }}
                 >
                   {t.pct}
@@ -1342,7 +1347,7 @@ function CostsTab({ slug, keyBase, fallback }) {
               {fallback.costs.paymentSchedule.totalLabel}
             </span>
             <span style={{ textAlign: 'right' }}>
-              <strong style={{ color: 'var(--lime)' }}>
+              <strong className={synth ? 'synth-caps' : undefined} style={{ color: 'var(--lime)', fontSize: synth ? 18 : undefined }}>
                 {fallback.costs.paymentSchedule.totalGross}
               </strong>
               <span style={{ color: 'var(--cream-dim)', marginLeft: 8, fontSize: 12 }}>

@@ -52,6 +52,16 @@ a {
   text-transform: uppercase;
 }
 
+/* 80s-synth caps for the Hit After Hit numeric displays (prices,
+   tranche percentages, totals). Lighter and more open than Archivo
+   Black so £65K + DELIVERY breathes. */
+.synth-caps {
+  font-family: 'Audiowide', 'Archivo Black', 'DM Sans', sans-serif;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
 .eyebrow {
   font-size: 12px;
   letter-spacing: 0.28em;
