@@ -1180,23 +1180,25 @@ function CostsTab({ slug, keyBase, fallback }) {
                 gap: 14,
               }}
             >
-              <div>
-                <div style={{ fontSize: 11, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--lime)' }}>
-                  Option {n}
+              <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' }}>
+                <div style={{ minWidth: 0 }}>
+                  <div style={{ fontSize: 11, letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--lime)' }}>
+                    Option {n}
+                  </div>
+                  <h3 className="display" style={{ fontSize: 22, color: 'var(--cream)', marginTop: 4 }}>
+                    <Editable k={`${keyBase}.costs.pkg_${n}.name`}>
+                      {c(`${keyBase}.costs.pkg_${n}.name`, p.name)}
+                    </Editable>
+                  </h3>
                 </div>
-                <h3 className="display" style={{ fontSize: 22, color: 'var(--cream)', marginTop: 4 }}>
-                  <Editable k={`${keyBase}.costs.pkg_${n}.name`}>
-                    {c(`${keyBase}.costs.pkg_${n}.name`, p.name)}
-                  </Editable>
-                </h3>
-              </div>
-              <div>
-                <div className={displayClass} style={{ fontSize: 44, color: 'var(--cream)', lineHeight: 1 }}>
-                  <Editable k={`${keyBase}.costs.pkg_${n}.total`}>
-                    {c(`${keyBase}.costs.pkg_${n}.total`, p.total)}
-                  </Editable>
+                <div style={{ textAlign: 'right', flexShrink: 0 }}>
+                  <div className={displayClass} style={{ fontSize: 'clamp(28px, 4vw, 40px)', color: 'var(--lime)', lineHeight: 1 }}>
+                    <Editable k={`${keyBase}.costs.pkg_${n}.total`}>
+                      {c(`${keyBase}.costs.pkg_${n}.total`, p.total)}
+                    </Editable>
+                  </div>
+                  <div style={{ fontSize: 12, color: 'var(--cream-dim)', marginTop: 4 }}>+ VAT</div>
                 </div>
-                <div style={{ fontSize: 12, color: 'var(--cream-dim)', marginTop: 4 }}>+ VAT</div>
               </div>
               <div style={{ color: 'var(--cream-dim)', fontSize: 14, lineHeight: 1.55 }}>
                 <Editable k={`${keyBase}.costs.pkg_${n}.blurb`} multiline>
