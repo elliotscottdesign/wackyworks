@@ -1368,7 +1368,7 @@ function SectionHead({ slug, keyBase, eyebrowKey, eyebrowFallback, titleKey, tit
   const c = useContent()
   return (
     <div style={{ marginBottom: 28, maxWidth: 820 }}>
-      {eyebrowKey && (
+      {eyebrowKey && c(eyebrowKey, eyebrowFallback) && (
         <div className="eyebrow" style={{ marginBottom: 10 }}>
           <Editable k={eyebrowKey}>{c(eyebrowKey, eyebrowFallback)}</Editable>
         </div>
